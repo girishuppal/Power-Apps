@@ -5,3 +5,9 @@
 - Hosted inside Microsoft Power Platform
 
 Enable Power Apps Code apps in a Power Platform environment
+
+>Run the Power App - Code App <br>
+`pac code run`
+
+>Deploy the Power App - Code Apps <br>
+`pac code push`
