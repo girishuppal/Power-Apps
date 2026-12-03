@@ -6,6 +6,12 @@
 
 Enable Power Apps Code apps in a Power Platform environment
 
+> Run the solution (NodeJS) <br>
+`npm run dev`
+
+> Build the solution (NodeJS) <br>
+`npm run build`
+
 >Run the Power App - Code App <br>
 `pac code run`
 
