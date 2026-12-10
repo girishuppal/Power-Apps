@@ -1,14 +1,27 @@
 # Power Apps Code App - Prompt
 
-`add drag and drop functionality`
+
+### Different UI Controls
 
 `create agile story tracker board`
 
 `create kanban board`
 
-`add top right button labelled "+ Add Item"`
+`Create a responsive page  with a collapsible left navigation sidebar, a top header displaying the app title and a main content area`
+
+`Set up routing for Dashboard, Records, Settings page using mock data` 
+
+### Animations
+
+`add drag and drop functionality`
 
 `The design uses a warm aesthetic with emerald and amber tones and smooth animations`
+
+### Grid or Table
+
+### Others
+
+`add top right button labelled "+ Add Item"`
 
 `Each list includes search and filtering capabilities`
 
